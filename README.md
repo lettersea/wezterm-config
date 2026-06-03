@@ -6,6 +6,12 @@
 - Windows: `%USERPROFILE%\.config\wezterm`
 - Mac: `~/.config/wezterm`
 
+## 资源
+
+### 字体
+
+- [maple-font](https://github.com/subframe7536/maple-font/releases)
+
 
 ## 致谢
 
